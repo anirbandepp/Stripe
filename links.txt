@@ -1,0 +1,47 @@
+Payment Gateway Integration
+===========================
+
+Part-1
+How to integrate Stripe Payment in React and Node.js (Step by Step)!
+https://www.youtube.com/watch?v=3OOHC_UzrKA&t=130s
+
+Part-2
+How to integrate Stripe Subscriptions in React and Node.js (Step by Step)!
+https://www.youtube.com/watch?v=tqt9Vo7CXWM&t=26s
+
+
+Webhook
+=======
+
+Learn Code With Durgesh
+=======================
+=>Webhook VS API | What is Webhooks | Explained in detail with example | Hindi
+https://www.youtube.com/watch?v=GND6y6lolZw
+
+=>Webhooks in Real Project | Implementing Webhook in Ecommerce Project in Hindi
+https://www.youtube.com/watch?v=GdWHyFdV1W0&t=209s&pp=0gcJCcYJAYcqIYzv
+================================================================================================
+
+Web Codder
+==========
+=> Master Stripe Subscriptions with React & Node.js | Full-Stack Integration Tutorial [2025]
+https://youtu.be/gXlGP-BeQks?si=8T7c6QK2WkJtC1Sp
+================================================================================================
+
+Programming Experience
+======================
+=> Trial & Subscription
+Playlist: https://www.youtube.com/playlist?list=PLQDioScEMUhmoA3JKVR22lmMbvVlFKgHO
+================================================================================================
+
+
+=> *** Ultimate Stripe Tutorial for Beginners in 5 HOURS - Subscriptions, Payments, Emails ***
+   *** 5 hours video all in one ***
+https://youtu.be/_YCC9Osq6y4?si=3pai27Mh6NuvYvyM
+
+=>Stripe Subscriptions with Next.js - Full Course 2024
+https://youtu.be/R9PwoQwVpPQ?si=u7FO5Ng03BSnQPeS
+
+==================================
+Stripe Document: stripe trial days
+==================================
